@@ -1,0 +1,17 @@
+{
+    "select_line": "Select Line",
+    "select_direction": "Select Direction",
+    "towards": "Towards",
+    "start_journey": "Start Journey",
+    "stations": "Stations",
+    "transfer_lines": "Transfer lines",
+    "door_left": "Left",
+    "door_right": "Right",
+    "next_stop": "Next stop",
+    "gps_low_accuracy": "Low GPS accuracy",
+    "gps_waiting": "Waiting for location...",
+    "not_near_station": "Not near any station",
+    "homepage_description": "Know which side the doors open before you arrive.",
+    "home": "Home",
+    "distance_error": "You are not within 300 meters of any station"
+}

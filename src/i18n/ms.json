@@ -1,0 +1,17 @@
+{
+    "select_line": "Pilih Laluan",
+    "select_direction": "Pilih Arah",
+    "towards": "Menuju",
+    "start_journey": "Mula Perjalanan",
+    "stations": "Stesen",
+    "transfer_lines": "Laluan pertukaran",
+    "door_left": "Kiri",
+    "door_right": "Kanan",
+    "next_stop": "Perhentian seterusnya",
+    "gps_low_accuracy": "Ketepatan GPS rendah",
+    "gps_waiting": "Menunggu lokasi...",
+    "not_near_station": "Tidak berhampiran mana-mana stesen",
+    "homepage_description": "Ketahui sebelah mana pintu terbuka sebelum tiba di stesen destinasi anda.",
+    "home": "Laman utama",
+    "distance_error": "Jarak terdekat anda ke stesen terdekat melebihi 300 meter."
+}
